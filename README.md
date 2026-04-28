@@ -1,56 +1,65 @@
-# Kuwait Equipment Marketplace MVP
+# 🇰🇼 Kuwait Equipment Marketplace MVP
 
-A specialized marketplace platform for listing, selling, and renting equipment in Kuwait. This project features a robust FastAPI backend and a React frontend.
+A specialized marketplace platform designed for the Kuwaiti market, allowing users to list, sell, and rent heavy machinery and construction equipment. This MVP features a high-performance **FastAPI** backend and a modern **React** frontend.
 
-## Features
+---
 
-- **User Authentication**: Secure registration and login using JWT (JSON Web Tokens) and password hashing with Bcrypt.
-- **Equipment Listings**: Support for both Sales and Rentals with flexible pricing (daily, weekly, monthly).
-- **Booking System**: Real-time availability management and booking for rental equipment.
-- **Location Based**: Designed for the Kuwaiti market with location tagging.
+## 🚀 Features
 
-## Tech Stack
+-   **Secure Authentication**: Implementation of OAuth2 with password hashing (Bcrypt) and JWT tokens.
+-   **Dynamic Listings**: Support for dual-mode listings (Sale or Rent).
+-   **Flexible Rental Pricing**: Granular pricing models for daily, weekly, and monthly rental periods.
+-   **Booking Engine**: Integrated system to manage rental durations and total price calculations.
+-   **Localized Search**: Architecture prepared for Kuwait-specific location tagging and filtering.
 
-### Backend
-- **Framework**: [FastAPI](https://fastapi.tiangolo.com/)
-- **ORM**: [SQLAlchemy](https://www.sqlalchemy.org/)
-- **Database**: SQLite (Development)
-- **Validation**: Pydantic
-- **Security**: Passlib (Bcrypt) & Python-Jose (JWT)
+## 🛠 Tech Stack
 
-### Frontend
-- **Framework**: React
-- **Tooling**: PostCSS / Autoprefixer
+### Backend (Python)
+-   **Framework**: [FastAPI](https://fastapi.tiangolo.com/) - High performance, easy to learn, fast to code.
+-   **Database & ORM**: [SQLAlchemy](https://www.sqlalchemy.org/) with SQLite for rapid development.
+-   **Data Validation**: [Pydantic](https://docs.pydantic.dev/) for strict type checking and serialization.
+-   **Security**: [Passlib](https://passlib.readthedocs.io/) and [Python-Jose](https://python-jose.readthedocs.io/) for JWT handling.
 
-## Getting Started
+### Frontend (JavaScript)
+-   **Framework**: [React](https://reactjs.org/)
+-   **Styling**: PostCSS with Autoprefixer for cross-browser compatibility.
 
-### Prerequisites
-- Python 3.9+
-- Node.js & npm
+---
 
-### Backend Setup
-1. Navigate to the root directory.
-2. Install dependencies:
-   ```bash
-   pip install fastapi uvicorn sqlalchemy passlib[bcrypt] python-jose[cryptography] python-multipart
-   ```
-3. Run the server:
-   ```bash
-   uvicorn app.main:app --reload
-   ```
-   The API will be available at `http://127.0.0.1:8000`.
-   Access the interactive docs at `http://127.0.0.1:8000/docs`.
+## 📦 Getting Started
 
-### Frontend Setup
-1. Navigate to the `frontend` directory.
-2. Install dependencies:
-   ```bash
-   npm install
-   ```
-3. Start the development server:
-   ```bash
-   npm start
-   ```
+### 1. Prerequisites
+-   Python 3.9+
+-   Node.js (v16+) & npm
 
-## License
+### 2. Backend Installation
+From the project root:
+```bash
+# Install Python dependencies
+pip install -r requirements.txt
+
+# Start the FastAPI server
+uvicorn app.main:app --reload
+```
+*API documentation is available at:* `http://127.0.0.1:8000/docs`
+
+### 3. Frontend Installation
+From the `frontend` directory:
+```bash
+# Install JS dependencies
+npm install
+
+# Start the React development server
+npm start
+```
+
+---
+
+## 🗺 Roadmap
+-   [ ] **PostgreSQL Migration**: Move from SQLite to PostgreSQL for production readiness.
+-   [ ] **Image Uploads**: Integration with AWS S3 for equipment photos.
+-   [ ] **Payment Integration**: Support for local payment gateways like KNET.
+-   [ ] **Map View**: Interactive map for equipment location discovery in Kuwait.
+
+## 📄 License
 MIT
