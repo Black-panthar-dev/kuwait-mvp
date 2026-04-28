@@ -1,70 +1,65 @@
-# Getting Started with Create React App
+# 🇰🇼 Kuwait Equipment Marketplace MVP
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A specialized marketplace platform designed for the Kuwaiti market, allowing users to list, sell, and rent heavy machinery and construction equipment. This MVP features a high-performance **FastAPI** backend and a modern **React** frontend.
 
-## Available Scripts
+---
 
-In the project directory, you can run:
+## 🚀 Features
 
-### `npm start`
+-   **Secure Authentication**: Implementation of OAuth2 with password hashing (Bcrypt) and JWT tokens.
+-   **Dynamic Listings**: Support for dual-mode listings (Sale or Rent).
+-   **Flexible Rental Pricing**: Granular pricing models for daily, weekly, and monthly rental periods.
+-   **Booking Engine**: Integrated system to manage rental durations and total price calculations.
+-   **Localized Search**: Architecture prepared for Kuwait-specific location tagging and filtering.
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+## 🛠 Tech Stack
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+### Backend (Python)
+-   **Framework**: [FastAPI](https://fastapi.tiangolo.com/) - High performance, easy to learn, fast to code.
+-   **Database & ORM**: [SQLAlchemy](https://www.sqlalchemy.org/) with SQLite for rapid development.
+-   **Data Validation**: [Pydantic](https://docs.pydantic.dev/) for strict type checking and serialization.
+-   **Security**: [Passlib](https://passlib.readthedocs.io/) and [Python-Jose](https://python-jose.readthedocs.io/) for JWT handling.
 
-### `npm test`
+### Frontend (JavaScript)
+-   **Framework**: [React](https://reactjs.org/)
+-   **Styling**: PostCSS with Autoprefixer for cross-browser compatibility.
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+---
 
-### `npm run build`
+## 📦 Getting Started
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+### 1. Prerequisites
+-   Python 3.9+
+-   Node.js (v16+) & npm
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+### 2. Backend Installation
+From the project root:
+```bash
+# Install Python dependencies
+pip install -r requirements.txt
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+# Start the FastAPI server
+uvicorn app.main:app --reload
+```
+*API documentation is available at:* `http://127.0.0.1:8000/docs`
 
-### `npm run eject`
+### 3. Frontend Installation
+From the `frontend` directory:
+```bash
+# Install JS dependencies
+npm install
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+# Start the React development server
+npm start
+```
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+---
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+## 🗺 Roadmap
+-   [ ] **PostgreSQL Migration**: Move from SQLite to PostgreSQL for production readiness.
+-   [ ] **Image Uploads**: Integration with AWS S3 for equipment photos.
+-   [ ] **Payment Integration**: Support for local payment gateways like KNET.
+-   [ ] **Map View**: Interactive map for equipment location discovery in Kuwait.
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+## 📄 License
+MIT
